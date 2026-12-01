@@ -350,6 +350,19 @@
       "path": "lab/MyNotes",
       "viewUrl": "https://github.com/UdayBansal0109/BackendDevelopment/tree/main/lab/MyNotes",
       "readmeUrl": "https://udaybansal0109.github.io/BackendDevelopment/lab/MyNotes/Report.html"
+    },
+    {
+      "code": "Final",
+      "title": "Final Exam – Containerized To-Do App (Docker)",
+      "desc": "Django To-Do app in a Docker image with Gunicorn, port mapping and a docker-data volume that keeps tasks after the container is removed.",
+      "tags": [
+        "Docker",
+        "Django",
+        "SQLite"
+      ],
+      "path": "lab/Final-Exam-Docker-ToDo",
+      "viewUrl": "https://github.com/UdayBansal0109/BackendDevelopment/tree/main/lab/Final-Exam-Docker-ToDo",
+      "readmeUrl": "https://udaybansal0109.github.io/BackendDevelopment/lab/Final-Exam-Docker-ToDo/Report.html"
     }
   ],
   "assignments": [

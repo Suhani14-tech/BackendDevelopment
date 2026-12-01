@@ -67,7 +67,8 @@ backend/
 │   ├── Experiment-13A-Mongoose/      # MongoDB with Mongoose
 │   ├── Experiment-13B-Mongo-Todo-JWT/    # JWT authentication + todo API
 │   ├── Experiment-15-Django-ToDo/    # Django to-do application
-│   └── MyNotes/                      # Mid-semester exam project
+│   ├── MyNotes/                      # Mid-semester exam project
+│   └── Final-Exam-Docker-ToDo/       # Final exam: containerized To-Do app
 │
 ├── theory/                           # Lecture exercises and assignments
 │   ├── Lecture 3/  ... Lecture 29/   # Individual lecture exercises
@@ -146,6 +147,7 @@ Each experiment builds progressively from front-end basics to full-stack develop
 | 13B | JWT login and todo API | Express, MongoDB, JWT | [View](lab/Experiment-13B-Mongo-Todo-JWT/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-13B-Mongo-Todo-JWT/Report.html) |
 | 15 | Django To-Do application | Django, SQLite | [View](lab/Experiment-15-Django-ToDo/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-15-Django-ToDo/Report.html) |
 | Mid-Sem | MyNotes (exam project) | Express, EJS, MongoDB | [View](lab/MyNotes/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/MyNotes/Report.html) |
+| Final | Containerized To-Do app (final exam) | Docker, Django, SQLite | [View](lab/Final-Exam-Docker-ToDo/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Final-Exam-Docker-ToDo/Report.html) |
 
 > Full lab index with highlights: [lab/README.md](lab/README.md)
 

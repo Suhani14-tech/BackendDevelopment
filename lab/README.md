@@ -6,7 +6,7 @@
 
 ## Overview
 
-Nine laboratory experiments covering the progression from front-end fundamentals through full-stack development with Node.js, Express, MongoDB and Django.
+Nine laboratory experiments and the final exam task, covering the progression from front-end fundamentals through full-stack development with Node.js, Express, MongoDB and Django, to containerizing an application with Docker.
 
 ---
 
@@ -23,6 +23,7 @@ Nine laboratory experiments covering the progression from front-end fundamentals
 | 13B | [JWT login and todo API](Experiment-13B-Mongo-Todo-JWT/) | Express, MongoDB, JWT | bcrypt hashing, auth middleware, protected CRUD | [View](Experiment-13B-Mongo-Todo-JWT/README.md) |
 | 15 | [Django To-Do (Task Tracker)](Experiment-15-Django-ToDo/) | Django, SQLite | Models, views, templates, static files, 14 tests | [View](Experiment-15-Django-ToDo/README.md) |
 | Mid-Sem | [MyNotes (exam project)](MyNotes/) | Express, EJS, MongoDB | Add, list and delete notes | [View](MyNotes/README.md) |
+| Final | [Containerized To-Do app (final exam)](Final-Exam-Docker-ToDo/) | Docker, Django, SQLite | Dockerfile, port mapping, volume, data persistence, 19 tests | [View](Final-Exam-Docker-ToDo/README.md) |
 
 ---
 
@@ -32,7 +33,8 @@ Nine laboratory experiments covering the progression from front-end fundamentals
 |---|---|
 | Node.js 18+ and npm | Experiments 05, 07-08, 12A, 12B, 13A, 13B, MyNotes |
 | MongoDB Community Server | Experiments 13A, 13B, MyNotes |
-| Python 3.12+ | Experiment 15 (Django) |
+| Python 3.12+ | Experiment 15 (Django), Final exam (local run) |
+| Docker Desktop | Final exam (containerized To-Do app) |
 | Any modern browser | Experiments 01, 07-08 |
 
 Each experiment folder contains its own README with setup instructions, task tables, run commands and test results.
