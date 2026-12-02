@@ -80,7 +80,7 @@ so the remote contents equal the `HEAD` tree. Each folder below compares the wor
 | `.gitignore` | Modified Locally — Update Required | audited – see *Ignore rules* below |
 | `BACKEND_COURSEWORK_INVENTORY.md`, `BACKEND_COMPLETION_TRACKER.md` | Missing on GitHub — Upload Required | coursework tracking documents |
 | `GITHUB_SYNC_INVENTORY.md` | Missing on GitHub — Upload Required | this file |
-| `pbl-assignment/` | Needs Attention | **not** added to this repository – published as the separate public repository [Backend-PBL](https://github.com/UdayBansal0109/Backend-PBL); ignored here via `.gitignore` |
+| `pbl-assignment/` | Needs Attention | **not** added to this repository – published as the separate public repository [Backend-PBL](https://github.com/Suhani14-tech/Backend-PBL); ignored here via `.gitignore` |
 | `lab/MyNotes/` | Missing on GitHub — Upload Required | was untracked in commit `242917d` because its `node_modules` had been committed; now in `lab/` and uploaded **without** `node_modules` |
 | `lab/Experiment-15-Django-ToDo/todo/static/todo/images/logo.png.png` | Modified Locally — Update Required | renamed to `logo.png` (the template loads `logo.png`; the old name gave a 404) |
 | `theory/Lecture 26_Django_Framework/students/migrations/__pycache__/*.pyc` | Needs Attention → resolved | compiled cache file was tracked; removed from the index with `git rm --cached` (local file kept) |
@@ -110,5 +110,5 @@ Checked with `git status --ignored` / `git check-ignore`: no README, source file
 | BackendDevelopment push | ✅ `6e96458..8ebbf3d` (192 files: 166 added, 24 modified, 1 renamed, 1 removed from the index) |
 | GitHub Pages | ✅ source `main` / `docs` → <https://Suhani14-tech.github.io/BackendDevelopment/> (HTTP 200, CSS/JS/JSON served) |
 | Website links | ✅ 57 / 57 View, README and repository links return HTTP 200 |
-| Backend-PBL | ✅ public repository <https://github.com/UdayBansal0109/Backend-PBL>, independent history (`d03223f`), 11 files identical to local |
+| Backend-PBL | ✅ public repository <https://github.com/Suhani14-tech/Backend-PBL>, independent history (`d03223f`), 11 files identical to local |
 | Backend-PBL GitHub Actions | ⚠️ tests ✅, Docker build ✅, container test ✅ – *Login to Docker Hub* fails until the `DOCKERUSERNAME` / `DOCKERTOKEN` secrets are added |

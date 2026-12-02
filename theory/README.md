@@ -53,6 +53,6 @@ Hands-on work from the lecture notes, organised by unit.
 
 <div align="center">
 
-[Repository Home](../README.md) | [Lab](../lab/README.md) | [PBL Assignment](https://github.com/UdayBansal0109/Backend-PBL)
+[Repository Home](../README.md) | [Lab](../lab/README.md) | [PBL Assignment](https://github.com/Suhani14-tech/Backend-PBL)
 
 </div>

@@ -201,7 +201,7 @@ Demonstrates how PostgreSQL can serve as both a relational and document database
 
 ## PBL Assignment
 
-**Repository:** [github.com/UdayBansal0109/Backend-PBL](https://github.com/UdayBansal0109/Backend-PBL)
+**Repository:** [github.com/Suhani14-tech/Backend-PBL](https://github.com/Suhani14-tech/Backend-PBL)
 
 A Student Management API built with FastAPI and SQLite, containerized with Docker and deployed through a GitHub Actions CI/CD pipeline. The pipeline runs automation tests, builds a Docker image, smoke-tests the container and pushes to Docker Hub.
 

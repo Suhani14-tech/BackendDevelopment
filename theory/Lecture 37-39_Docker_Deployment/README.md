@@ -75,6 +75,6 @@ Express `Dockerfile` in VS Code — Node.js container with npm ci and production
 ---
 <div align="center">
 
-[Lecture 29](../Lecture%2029_Django_Testing_Debugging/README.md) | [Theory Index](../README.md) | [PBL Assignment](https://github.com/UdayBansal0109/Backend-PBL)
+[Lecture 29](../Lecture%2029_Django_Testing_Debugging/README.md) | [Theory Index](../README.md) | [PBL Assignment](https://github.com/Suhani14-tech/Backend-PBL)
 
 </div>

@@ -43,6 +43,6 @@ Each experiment folder contains its own README with setup instructions, task tab
 
 <div align="center">
 
-[Repository Home](../README.md) | [Theory](../theory/README.md) | [PBL Assignment](https://github.com/UdayBansal0109/Backend-PBL)
+[Repository Home](../README.md) | [Theory](../theory/README.md) | [PBL Assignment](https://github.com/Suhani14-tech/Backend-PBL)
 
 </div>

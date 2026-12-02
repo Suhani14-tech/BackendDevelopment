@@ -72,7 +72,7 @@ Live at <https://Suhani14-tech.github.io/BackendDevelopment/> (GitHub Pages, `ma
 | U5-L52 | `theory/Lecture 52_Service_Discovery_Messaging` | Removed (Recycle Bin) | Real Consul + RabbitMQ (Docker): registration, discovery, events, duplicate skipped, idempotency after restart, unhealthy instance removed; FaaS function test |
 | U5-L55 | `theory/Lecture 55_Serverless` | Removed (Recycle Bin) | Handler + SAM template + duplicate test on DynamoDB Local PASS. **`sam deploy` / IAM AccessDenied checkpoint need your AWS account** |
 | U5-L58 | `theory/Lecture 58_Performance_Profiling` | Removed (Recycle Bin) | 6 autocannon runs; report with bottleneck evidence (189 → 8 448 req/s) |
-| PBL | [Backend-PBL](https://github.com/UdayBansal0109/Backend-PBL) (local `pbl-assignment/`) | Needs Attention | Public repo pushed; Actions run: tests ✅, Docker build ✅, container smoke test ✅. **Add DOCKERUSERNAME / DOCKERTOKEN secrets so the Docker Hub push step succeeds** |
+| PBL | [Backend-PBL](https://github.com/Suhani14-tech/Backend-PBL) (local `pbl-assignment/`) | Needs Attention | Public repo pushed; Actions run: tests ✅, Docker build ✅, container smoke test ✅. **Add DOCKERUSERNAME / DOCKERTOKEN secrets so the Docker Hub push step succeeds** |
 | U3-OptA | Django Forms (optional) | Pending | Marked *Optional* in the course – not implemented in this pass |
 | U3-OptB | Django File Uploads (optional) | Pending | Marked *Optional* in the course – not implemented in this pass |
 
