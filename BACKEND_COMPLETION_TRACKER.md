@@ -14,7 +14,7 @@ _Last updated: 2026-11-25_
 > 30, 31, 40-41, 42-43, 44-45, 46-47, 48, 49, 52, 55, 58` folders and `Assignment/Assignment 3`.
 
 ## 🌐 Website
-Live at <https://udaybansal0109.github.io/BackendDevelopment/> (GitHub Pages, `main` / `docs`) – all 57 links verified.
+Live at <https://Suhani14-tech.github.io/BackendDevelopment/> (GitHub Pages, `main` / `docs`) – all 57 links verified.
 
 ## Lab
 | ID | Folder | Status | Verification |

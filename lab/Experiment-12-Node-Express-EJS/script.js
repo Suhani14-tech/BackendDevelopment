@@ -1,6 +1,6 @@
 console.log("Hello from Node.js!");
 
-const name = "Uday Bansal";
+const name = "Suhani Kumari";
 const course = "Backend Development";
 
 console.log(`Welcome ${name} to ${course}`);

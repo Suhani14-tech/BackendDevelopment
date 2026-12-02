@@ -44,7 +44,7 @@ app.get('/text', (req, res) => {
 
     // Task 1: details as plain text
     res.type('text').send(
-        'Name: Uday Bansal | Roll No (SAP ID): 590013278 | Branch: Core CSE'
+        'Name: Suhani Kumari | Roll No (SAP ID): 590011603 | Branch: Core CSE'
     );
 
 });
@@ -56,8 +56,8 @@ app.get('/html', (req, res) => {
     // Task 1: details as HTML
     res.send(
         '<h1>HTML Response</h1>' +
-        '<p><strong>Name:</strong> Uday Bansal</p>' +
-        '<p><strong>Roll No (SAP ID):</strong> 590013278</p>' +
+        '<p><strong>Name:</strong> Suhani Kumari</p>' +
+        '<p><strong>Roll No (SAP ID):</strong> 590011603</p>' +
         '<p><strong>Branch:</strong> Core CSE</p>'
     );
 
@@ -75,11 +75,11 @@ app.get('/json', (req, res) => {
 
         data: {
 
-            name: 'Uday Bansal',
+            name: 'Suhani Kumari',
 
-            rollNo: '590013278',
+            rollNo: '590011603',
 
-            sapId: '590013278',
+            sapId: '590011603',
 
             branch: 'Core CSE',
 
@@ -389,7 +389,7 @@ app.get('/profile/:id', (req, res) => {
 
         id: req.params.id,
 
-        name: 'Uday Bansal',
+        name: 'Suhani Kumari',
 
         email: 'uday@example.com',
 

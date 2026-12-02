@@ -6,7 +6,7 @@
 
 **University of Petroleum and Energy Studies (UPES), Dehradun**
 
-**Uday Bansal** | SAP ID: 590013278
+**Suhani Kumari** | SAP ID: 590011603
 
 </div>
 
@@ -16,7 +16,7 @@
 
 This repository contains the complete coursework for the **Backend Development** course (CSFS3008P) at UPES, covering backend fundamentals from HTTP and REST APIs through databases, frameworks, containerization and CI/CD pipelines. The work spans five units with hands-on lab experiments, lecture exercises, graded assignments and a Project-Based Learning (PBL) project.
 
-**Coursework Website:** [udaybansal0109.github.io/BackendDevelopment](https://udaybansal0109.github.io/BackendDevelopment/)
+**Coursework Website:** [Suhani14-tech.github.io/BackendDevelopment](https://Suhani14-tech.github.io/BackendDevelopment/)
 | **Course Material:** [UPES SOCS Lectures](https://upessocs.github.io/#d=/Lectures/Backend%20Development/&f=list.txt)
 
 ---
@@ -92,12 +92,12 @@ Covers server setup, HTTP fundamentals, REST API design, sessions, web storage a
 
 | Lecture | Topic | Stack | README | Report |
 |:-:|---|---|:-:|:-:|
-| 3 | Setting up the backend environment | Express, Flask | [View](theory/Lecture%203/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%203/Report.html) |
-| 4 | HTTP requests, DevTools, curl, Postman, fetch | HTTP tools | [View](theory/Lecture%204/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%204/Report.html) |
-| 5 | RESTful APIs with FastAPI | FastAPI, Swagger | [View](theory/Lecture%205/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%205/Report.html) |
-| 6 | Sessions, cookies and state management | Theory | [View](theory/Lecture%206/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%206/Report.html) |
-| 7 | localStorage, sessionStorage and JSON | JavaScript | [View](theory/Lecture%207/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%207/Report.html) |
-| 8 | Server-side rendering and templating | EJS, Jinja2 | [View](theory/Lecture%208/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%208/Report.html) |
+| 3 | Setting up the backend environment | Express, Flask | [View](theory/Lecture%203/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%203/Report.html) |
+| 4 | HTTP requests, DevTools, curl, Postman, fetch | HTTP tools | [View](theory/Lecture%204/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%204/Report.html) |
+| 5 | RESTful APIs with FastAPI | FastAPI, Swagger | [View](theory/Lecture%205/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%205/Report.html) |
+| 6 | Sessions, cookies and state management | Theory | [View](theory/Lecture%206/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%206/Report.html) |
+| 7 | localStorage, sessionStorage and JSON | JavaScript | [View](theory/Lecture%207/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%207/Report.html) |
+| 8 | Server-side rendering and templating | EJS, Jinja2 | [View](theory/Lecture%208/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%208/Report.html) |
 
 ## Unit 2 — Databases and RESTful APIs
 
@@ -105,10 +105,10 @@ Covers relational and document databases, schema design, normalization and build
 
 | Lecture | Topic | Stack | README | Report |
 |:-:|---|---|:-:|:-:|
-| 13 | Introduction to databases | PostgreSQL, MongoDB | [View](theory/Lecture%2013/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2013/Report.html) |
-| 14 | Schema design and normalization (3NF) | PostgreSQL | [View](theory/Lecture%2014/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2014/Report.html) |
-| 15 | Data modeling | SQLAlchemy, Mongoose | [View](theory/Lecture%2015/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2015/Report.html) |
-| 19 | Implementing RESTful APIs | FastAPI, SQLAlchemy | [View](theory/Lecture%2019_RESTful_APIs/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2019_RESTful_APIs/Report.html) |
+| 13 | Introduction to databases | PostgreSQL, MongoDB | [View](theory/Lecture%2013/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2013/Report.html) |
+| 14 | Schema design and normalization (3NF) | PostgreSQL | [View](theory/Lecture%2014/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2014/Report.html) |
+| 15 | Data modeling | SQLAlchemy, Mongoose | [View](theory/Lecture%2015/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2015/Report.html) |
+| 19 | Implementing RESTful APIs | FastAPI, SQLAlchemy | [View](theory/Lecture%2019_RESTful_APIs/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2019_RESTful_APIs/Report.html) |
 
 ## Unit 3 — Backend Frameworks
 
@@ -116,9 +116,9 @@ Covers Express.js and Django in depth, including middleware, authentication, tes
 
 | Lecture | Topic | Stack | README | Report |
 |:-:|---|---|:-:|:-:|
-| 25 | Introduction to Express.js | Express | [View](theory/Lecture%2025_Express/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2025_Express/Report.html) |
-| 26 | Django framework (includes L27-L31 features) | Django | [View](theory/Lecture%2026_Django_Framework/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2026_Django_Framework/Report.html) |
-| 29 | Testing and debugging Django | Django, unittest | [View](theory/Lecture%2029_Django_Testing_Debugging/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2029_Django_Testing_Debugging/Report.html) |
+| 25 | Introduction to Express.js | Express | [View](theory/Lecture%2025_Express/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2025_Express/Report.html) |
+| 26 | Django framework (includes L27-L31 features) | Django | [View](theory/Lecture%2026_Django_Framework/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2026_Django_Framework/Report.html) |
+| 29 | Testing and debugging Django | Django, unittest | [View](theory/Lecture%2029_Django_Testing_Debugging/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2029_Django_Testing_Debugging/Report.html) |
 
 ## Unit 4 — Deployment, CI/CD and Scaling
 
@@ -126,9 +126,9 @@ Covers Docker fundamentals, containerization, deployment and CI/CD pipelines.
 
 | Folder | Topic | Stack | README | Report |
 |:-:|---|---|:-:|:-:|
-| — | Docker basic commands | Docker, nginx | [View](theory/Docker%20Basic%20Commands/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Docker%20Basic%20Commands/Report.html) |
-| — | Express.js containerized task | Express, Docker | [View](theory/Express.js%20Task/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Express.js%20Task/Report.html) |
-| 37-39 | Deployment and containerization | Docker, FastAPI, Express | [View](theory/Lecture%2037-39_Docker_Deployment/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/theory/Lecture%2037-39_Docker_Deployment/Report.html) |
+| — | Docker basic commands | Docker, nginx | [View](theory/Docker%20Basic%20Commands/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Docker%20Basic%20Commands/Report.html) |
+| — | Express.js containerized task | Express, Docker | [View](theory/Express.js%20Task/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Express.js%20Task/Report.html) |
+| 37-39 | Deployment and containerization | Docker, FastAPI, Express | [View](theory/Lecture%2037-39_Docker_Deployment/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/theory/Lecture%2037-39_Docker_Deployment/Report.html) |
 
 ---
 
@@ -138,16 +138,16 @@ Each experiment builds progressively from front-end basics to full-stack develop
 
 | # | Experiment | Technologies | README | Report |
 |:-:|---|---|:-:|:-:|
-| 01 | All elements of HTML5 | HTML5, CSS | [View](lab/Experiment-01-HTML5/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-01-HTML5/Report.html) |
-| 05 | JavaScript arrays, objects and functions | JavaScript, Node.js | [View](lab/Experiment-05-JavaScript/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-05-JavaScript/Report.html) |
-| 07-08 | ES6 features, DOM and event handling | ES6, DOM | [View](lab/Experiment-07-08-ES6-DOM/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-07-08-ES6-DOM/Report.html) |
-| 12A | Node.js, Express and EJS templates | Express, EJS | [View](lab/Experiment-12-Node-Express-EJS/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-12-Node-Express-EJS/Report.html) |
-| 12B | Sessions and cookies | Express, express-session | [View](lab/Experiment-12B-Sessions-Cookies/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-12B-Sessions-Cookies/Report.html) |
-| 13A | MongoDB with Mongoose | Express, Mongoose | [View](lab/Experiment-13A-Mongoose/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-13A-Mongoose/Report.html) |
-| 13B | JWT login and todo API | Express, MongoDB, JWT | [View](lab/Experiment-13B-Mongo-Todo-JWT/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-13B-Mongo-Todo-JWT/Report.html) |
-| 15 | Django To-Do application | Django, SQLite | [View](lab/Experiment-15-Django-ToDo/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Experiment-15-Django-ToDo/Report.html) |
-| Mid-Sem | MyNotes (exam project) | Express, EJS, MongoDB | [View](lab/MyNotes/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/MyNotes/Report.html) |
-| Final | Containerized To-Do app (final exam) | Docker, Django, SQLite | [View](lab/Final-Exam-Docker-ToDo/README.md) | [Report](https://udaybansal0109.github.io/BackendDevelopment/lab/Final-Exam-Docker-ToDo/Report.html) |
+| 01 | All elements of HTML5 | HTML5, CSS | [View](lab/Experiment-01-HTML5/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-01-HTML5/Report.html) |
+| 05 | JavaScript arrays, objects and functions | JavaScript, Node.js | [View](lab/Experiment-05-JavaScript/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-05-JavaScript/Report.html) |
+| 07-08 | ES6 features, DOM and event handling | ES6, DOM | [View](lab/Experiment-07-08-ES6-DOM/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-07-08-ES6-DOM/Report.html) |
+| 12A | Node.js, Express and EJS templates | Express, EJS | [View](lab/Experiment-12-Node-Express-EJS/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-12-Node-Express-EJS/Report.html) |
+| 12B | Sessions and cookies | Express, express-session | [View](lab/Experiment-12B-Sessions-Cookies/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-12B-Sessions-Cookies/Report.html) |
+| 13A | MongoDB with Mongoose | Express, Mongoose | [View](lab/Experiment-13A-Mongoose/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-13A-Mongoose/Report.html) |
+| 13B | JWT login and todo API | Express, MongoDB, JWT | [View](lab/Experiment-13B-Mongo-Todo-JWT/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-13B-Mongo-Todo-JWT/Report.html) |
+| 15 | Django To-Do application | Django, SQLite | [View](lab/Experiment-15-Django-ToDo/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Experiment-15-Django-ToDo/Report.html) |
+| Mid-Sem | MyNotes (exam project) | Express, EJS, MongoDB | [View](lab/MyNotes/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/MyNotes/Report.html) |
+| Final | Containerized To-Do app (final exam) | Docker, Django, SQLite | [View](lab/Final-Exam-Docker-ToDo/README.md) | [Report](https://Suhani14-tech.github.io/BackendDevelopment/lab/Final-Exam-Docker-ToDo/Report.html) |
 
 > Full lab index with highlights: [lab/README.md](lab/README.md)
 
@@ -236,8 +236,8 @@ Each folder has its own README with specific setup instructions, run commands an
 
 <div align="center">
 
-**Uday Bansal** | B.Tech CSE, Semester 5 | UPES, School of Computer Science
+**Suhani Kumari** | B.Tech CSE, Semester 5 | UPES, School of Computer Science
 
-[Coursework Website](https://udaybansal0109.github.io/BackendDevelopment/) | [Course Material](https://upessocs.github.io/#d=/Lectures/Backend%20Development/&f=list.txt)
+[Coursework Website](https://Suhani14-tech.github.io/BackendDevelopment/) | [Course Material](https://upessocs.github.io/#d=/Lectures/Backend%20Development/&f=list.txt)
 
 </div>

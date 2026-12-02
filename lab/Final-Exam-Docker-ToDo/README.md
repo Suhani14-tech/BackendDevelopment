@@ -1,6 +1,6 @@
 # Final Examination Task — Containerize an Existing Application
 
-**Course:** Backend Development (CSFS3008P) | **Student:** Uday Bansal (590013278)
+**Course:** Backend Development (CSFS3008P) | **Student:** Suhani Kumari (590011603)
 
 ---
 

@@ -1,6 +1,6 @@
 # Assignment 2 — PostgreSQL as SQL + NoSQL: Working with JSONB
 
-**Name:** Uday Bansal · **SAP ID:** 590013278 · **Course:** Backend Development (CSFS3008P)
+**Name:** Suhani Kumari · **SAP ID:** 590011603 · **Course:** Backend Development (CSFS3008P)
 
 Supporting files in this folder: `products_jsonb.sql` (Part B, PostgreSQL), `postgres-output.txt`,
 `products_mongo.js` (Task 7, mongosh), `mongo-output.txt`.

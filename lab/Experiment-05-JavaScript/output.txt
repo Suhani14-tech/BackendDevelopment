@@ -9,8 +9,8 @@ Fruit 2: Banana
 Fruit 3: Mango
 
 --- Object Demonstration ---
-Student object: { name: 'Uday Bansal', age: 20, course: 'Backend Development' }
-Student Name: Uday Bansal
+Student object: { name: 'Suhani Kumari', age: 20, course: 'Backend Development' }
+Student Name: Suhani Kumari
 Student Course: Backend Development
 Object keys: [ 'name', 'age', 'course' ]
 

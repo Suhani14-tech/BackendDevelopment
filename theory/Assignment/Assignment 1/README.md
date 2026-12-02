@@ -1,6 +1,6 @@
 # Assignment I — Notes App with localStorage
 
-**Course:** Backend Development (CSFS3008P) | **Unit:** 1 | **Student:** Uday Bansal (590013278)
+**Course:** Backend Development (CSFS3008P) | **Unit:** 1 | **Student:** Suhani Kumari (590011603)
 
 ---
 

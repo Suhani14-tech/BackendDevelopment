@@ -23,7 +23,7 @@ fruits.forEach((fruit, index) => {
 
 // 2. Objects
 const student = {
-    name: 'Uday Bansal',
+    name: 'Suhani Kumari',
     age: 20,
     course: 'Backend Development'
 };
